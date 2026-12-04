@@ -34,7 +34,7 @@ export function A(attrs$jg$, rthost$jg$) {
             ], ($jg$v)=>attrs$jg$["on:change"] = $jg$v, rthost$jg$);
             const $jg$ = new ComponentHost$jg$(rthost$jg$[CONTEXT$jg$]);
             rthost$jg$[ROOT_NODES$jg$].push($jg$);
-            return renderFunctionComponent$jg$($jg$, Child, attrs$jg$);
+            return renderFunctionComponent$jg$($jg$, Child, attrs$jg$, true);
         })()
     ];
 }

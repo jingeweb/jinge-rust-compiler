@@ -19,7 +19,7 @@ export function A(attrs$jg$, rthost$jg$) {
             watchForDOMEventBind$jg$(ExprWatcher$jg$([
                 PathWatcher$jg$(state, [
                     "on"
-                ], true)
+                ], true, true)
             ], ($jg$a0)=>$jg$a0 ? first : second), $jg$, "click", false, rthost$jg$);
             rthost$jg$[ROOT_NODES$jg$].push($jg$);
             return $jg$;

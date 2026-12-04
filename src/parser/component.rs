@@ -106,6 +106,7 @@ impl TemplateParser {
     {
       emit_error(n.span, "组件 spread 透传不能同时定义 children 或命名 slot");
     }
+    let owns_props = !attrs.watch_props.is_empty() && attrs.spread_prop.is_none();
     let mut const_props = attrs.const_props;
     let mut slots = children_context.slots;
     if !attrs.slot_props.is_empty() {
@@ -197,6 +198,9 @@ impl TemplateParser {
       )));
     }
 
+    if owns_props {
+      render_fc_args.push(ast_create_arg_expr(ast_create_expr_lit_bool(true)));
+    }
     stmts.push(Stmt::Return(ReturnStmt {
       span: DUMMY_SP,
       arg: Some(ast_create_expr_call(

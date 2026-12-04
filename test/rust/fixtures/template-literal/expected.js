@@ -11,7 +11,7 @@ export function A(attrs$jg$, rthost$jg$) {
                 watchForRender$jg$(ExprWatcher$jg$([
                     PathWatcher$jg$(state, [
                         "name"
-                    ], true)
+                    ], true, true)
                 ], ($jg$a0)=>`Hello ${$jg$a0}`), ($jg$v)=>setTextContent$jg$($jg$, $jg$v), rthost$jg$);
                 return $jg$;
             })());

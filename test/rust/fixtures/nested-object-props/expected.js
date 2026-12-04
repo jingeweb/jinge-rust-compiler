@@ -27,7 +27,7 @@ export function A(attrs$jg$, rthost$jg$) {
             watchForRender$jg$(ExprWatcher$jg$([
                 PathWatcher$jg$(state, [
                     "n"
-                ], true)
+                ], true, true)
             ], ($jg$a0)=>({
                     deep: {
                         n: $jg$a0
@@ -35,7 +35,7 @@ export function A(attrs$jg$, rthost$jg$) {
                 })), ($jg$v)=>attrs$jg$["options"] = $jg$v, rthost$jg$);
             const $jg$ = new ComponentHost$jg$(rthost$jg$[CONTEXT$jg$]);
             rthost$jg$[ROOT_NODES$jg$].push($jg$);
-            return renderFunctionComponent$jg$($jg$, Child, attrs$jg$);
+            return renderFunctionComponent$jg$($jg$, Child, attrs$jg$, true);
         })()
     ];
 }

@@ -45,7 +45,7 @@ export function A(attrs$jg$, rthost$jg$) {
                                     ], ($jg$v)=>attrs$jg$["loop"] = $jg$v, host$jg$);
                                     const $jg$ = new ComponentHost$jg$(host$jg$[CONTEXT$jg$]);
                                     host$jg$[NON_ROOT_COMPONENT_NODES$jg$].push($jg$);
-                                    return renderFunctionComponent$jg$($jg$, For$jg$, attrs$jg$);
+                                    return renderFunctionComponent$jg$($jg$, For$jg$, attrs$jg$, true);
                                 })());
                                 host$jg$[ROOT_NODES$jg$].push($jg$);
                                 return $jg$;
@@ -57,7 +57,7 @@ export function A(attrs$jg$, rthost$jg$) {
                 ], ($jg$v)=>attrs$jg$["loop"] = $jg$v, rthost$jg$);
                 const $jg$ = new ComponentHost$jg$(rthost$jg$[CONTEXT$jg$]);
                 rthost$jg$[NON_ROOT_COMPONENT_NODES$jg$].push($jg$);
-                return renderFunctionComponent$jg$($jg$, For$jg$, attrs$jg$);
+                return renderFunctionComponent$jg$($jg$, For$jg$, attrs$jg$, true);
             })());
             rthost$jg$[ROOT_NODES$jg$].push($jg$);
             return $jg$;

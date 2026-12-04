@@ -12,6 +12,7 @@ use swc_ecma_visit::VisitWith;
 use crate::{
   ast::{
     ast_create_arg_expr, ast_create_expr_arrow_fn, ast_create_expr_call, ast_create_expr_ident,
+    ast_create_expr_lit_bool,
   },
   common::{
     IntlType, JINGE_IMPORT_DYM_PATH_WATCHER, JINGE_IMPORT_EXPR_WATCHER, JINGE_IMPORT_INTL_WATCHER,
@@ -202,9 +203,12 @@ impl ExprVisitor {
         }
       }
     } else if self.level == 0 {
-      args.push(ast_create_arg_expr(Box::new(Expr::Lit(Lit::Bool(
-        Bool::from(true),
-      )))));
+      args.push(ast_create_arg_expr(ast_create_expr_lit_bool(true)));
+      // Literal paths are private to generated subscriptions. The runtime may
+      // exclude them from notifications below unrelated root properties.
+      if !mem_parser.computed {
+        args.push(ast_create_arg_expr(ast_create_expr_lit_bool(true)));
+      }
     }
     self.expressions.push(*ast_create_expr_call(
       ast_create_expr_ident(if method.is_some() {

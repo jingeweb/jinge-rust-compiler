@@ -200,3 +200,20 @@ test('reactive class binding starts a real CSS keyframe animation and emits trus
   await page.locator('#rename').click();
   await expect(box).toHaveText('b');
 });
+
+test('a keyed move during entry keeps the in-flight CSS transition in supporting browsers', async ({page}) => {
+  test.skip(!(await page.evaluate(() => typeof Element.prototype.moveBefore === 'function')), 'Requires state-preserving DOM moves');
+  await page.addStyleTag({content:'#group .active {transition-duration: 1s}'});
+  await page.locator('#add-item').click();
+  const item=page.locator('#item-4');
+  await expectIntermediateOpacity(item);
+  const outcome=await item.evaluate(async el=>{
+    const animation=el.getAnimations().find(a=>a.transitionProperty==='opacity');
+    const finished=animation.finished.then(()=>true,()=>false);
+    const items=window.__E2E__.state.items;
+    items.unshift(items.pop());
+    await new Promise(requestAnimationFrame);
+    return {first:el===document.querySelector('#group [data-key]'), same:el.getAnimations().includes(animation), finished:await finished};
+  });
+  expect(outcome).toEqual({first:true,same:true,finished:true});
+});

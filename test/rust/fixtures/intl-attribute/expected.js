@@ -12,7 +12,7 @@ export function A(attrs$jg$, rthost$jg$) {
                 ExprWatcher$jg$([
                     PathWatcher$jg$(state, [
                         "name"
-                    ], true)
+                    ], true, true)
                 ], ($jg$a0)=>({
                         name: $jg$a0
                     }))

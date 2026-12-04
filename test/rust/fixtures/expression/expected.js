@@ -12,10 +12,10 @@ export function A(attrs$jg$, rthost$jg$) {
                 watchForRender$jg$(ExprWatcher$jg$([
                     PathWatcher$jg$(state, [
                         "n"
-                    ], true),
+                    ], true, true),
                     PathWatcher$jg$(state, [
                         "m"
-                    ], true)
+                    ], true, true)
                 ], ($jg$a0, $jg$a1)=>$jg$a0 * 2 + $jg$a1), ($jg$v)=>setTextContent$jg$($jg$, $jg$v), rthost$jg$);
                 return $jg$;
             })());
