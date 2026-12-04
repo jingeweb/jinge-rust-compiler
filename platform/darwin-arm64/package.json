@@ -1,6 +1,6 @@
 {
   "name": "jinge-compiler-darwin-arm64",
-  "version": "4.2.1",
+  "version": "4.3.0",
   "description": "jinge-compiler on macos-aarch64",
   "homepage": "https://github.com/jingeweb/jinge-rust-compiler#readme",
   "bugs": {
