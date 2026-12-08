@@ -884,9 +884,9 @@ checksum = "87951d615e539b79093477ecd12fd25e8870d41a7f842dfb76bbda747f971117"
 
 [[package]]
 name = "par-core"
-version = "2.0.0"
+version = "2.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e96cbd21255b7fb29a5d51ef38a779b517a91abd59e2756c039583f43ef4c90f"
+checksum = "ddd6cc7047c5bcdbe2404c07a8223d52edd48837b5fc9a773824cc3d536ded4f"
 dependencies = [
  "once_cell",
 ]
@@ -1343,9 +1343,9 @@ dependencies = [
 
 [[package]]
 name = "swc_core"
-version = "85.2.1"
+version = "86.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d5b8135c3f55aba201b42ee989b861626fdd7e695bd8ff5220749f3eda34bfbe"
+checksum = "1c6897b58b55cc3069b74208a54400236ebe3db017bf1aec91bb4846e061e369"
 dependencies = [
  "swc_allocator",
  "swc_atoms",
@@ -1460,9 +1460,9 @@ dependencies = [
 
 [[package]]
 name = "swc_ecma_transforms_base"
-version = "52.0.3"
+version = "52.0.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "254eacb6f466e869a62f3b3660cc24fe2a6471c5165f56097925732cc60f1609"
+checksum = "791a21270a38f42dd567901f6525eea52e39d2703446894a7f58238327288526"
 dependencies = [
  "better_scoped_tls",
  "indexmap",
@@ -1551,9 +1551,9 @@ dependencies = [
 
 [[package]]
 name = "swc_ecma_utils"
-version = "37.1.1"
+version = "37.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ad63066c59852cd43b85397ddfa6ca163e021f992cb0fd7fbaf6c0692800969b"
+checksum = "4ad09d7209921e70deafb5d1817f6a14e4b1e004a57488f73711c656756b905b"
 dependencies = [
  "dragonbox_ecma",
  "hashbrown 0.14.5",
